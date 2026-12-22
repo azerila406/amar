@@ -1,0 +1,4 @@
+Comparison,Test,Statistic,df (t or denominator),p,Reject
+"CDRSUM, low minus high thickness",t,8.662070568095867,744.5951652276142,2.858667709746476e-17,True
+"Thickness, dementia minus normal",t,-11.31043529921009,160.7938335794033,3.4207902237691632e-22,True
+Thickness by status,F,52.12525223527251,29.35100940302228,7.1295024222053865e-12,True
